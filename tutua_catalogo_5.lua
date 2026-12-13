@@ -1,3 +1,4 @@
+do end
 -- TUTUA HUB - catálogo visual para uma experiência própria no Roblox Studio
 -- Rendimentos base: https://eggping.com/pets (sem mutações)
 -- Fotos: preencha os IDs de imagens Roblox autorizadas; não há IDs verificados aqui.
@@ -109,3 +110,56 @@ for _, pet in ipairs(pets) do
     texto.Text = pet[1] .. "  |  " .. pet[2] .. "\n" .. pet[3]
     texto.Parent = linha
 end
+
+-- Melhorias adicionadas ao catálogo; código anterior preservado.
+lista.Position = UDim2.fromOffset(8, 120)
+lista.Size = UDim2.new(1, -16, 1, -128)
+local busca = Instance.new("TextBox")
+busca.Name = "Busca"
+busca.Position = UDim2.fromOffset(8, 44)
+busca.Size = UDim2.new(1, -16, 0, 32)
+busca.BackgroundColor3 = Color3.fromRGB(45, 20, 20)
+busca.TextColor3 = Color3.new(1, 1, 1)
+busca.PlaceholderText = "Buscar nome, raridade ou renda"
+busca.ClearTextOnFocus = false
+busca.Text = ""
+busca.TextSize = 14
+busca.Parent = painel
+Instance.new("UICorner", busca)
+local filtro = Instance.new("TextButton")
+filtro.Name = "FiltroFotos"
+filtro.Position = UDim2.fromOffset(8, 80)
+filtro.Size = UDim2.fromOffset(110, 32)
+filtro.BackgroundColor3 = Color3.fromRGB(100, 12, 17)
+filtro.TextColor3 = Color3.new(1, 1, 1)
+filtro.TextSize = 13
+filtro.Parent = painel
+Instance.new("UICorner", filtro)
+local contagem = Instance.new("TextLabel")
+contagem.Name = "Contagem"
+contagem.Position = UDim2.fromOffset(124, 80)
+contagem.Size = UDim2.new(1, -132, 0, 32)
+contagem.BackgroundTransparency = 1
+contagem.TextColor3 = Color3.new(1, 1, 1)
+contagem.TextSize = 13
+contagem.Parent = painel
+local soFotos = false
+local function atualizarBusca()
+    local termo = string.lower(busca.Text)
+    local quantidade = 0
+    filtro.Text = soFotos and "Com foto: SIM" or "Com foto: NÃO"
+    for _, linha in ipairs(lista:GetChildren()) do
+        if linha:IsA("Frame") then
+            local texto, imagem = linha:FindFirstChildOfClass("TextLabel"), linha:FindFirstChildOfClass("ImageLabel")
+            local corresponde = texto and string.find(string.lower(texto.Text), termo, 1, true) ~= nil
+            linha.Visible = not not (corresponde and (not soFotos or (imagem and imagem.Image ~= "")))
+            if linha.Visible then quantidade = quantidade + 1 end
+        end
+    end
+    contagem.Text = quantidade .. " / " .. #pets .. " bichos"
+    lista.CanvasSize = UDim2.fromOffset(0, quantidade * 72)
+    lista.CanvasPosition = Vector2.new(0, 0)
+end
+busca:GetPropertyChangedSignal("Text"):Connect(atualizarBusca)
+filtro.Activated:Connect(function() soFotos = not soFotos; atualizarBusca() end)
+atualizarBusca()
