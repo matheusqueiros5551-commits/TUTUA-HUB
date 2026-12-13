@@ -1,0 +1,3 @@
+Duckling|$4/s|Common
+Frog|$3/s|Common
+Dog|$2/s|Common
