@@ -1,0 +1,79 @@
+, 1, 1)
+natal.TextSize = 13
+natal.Parent = painel
+Instance.new("UICorner", natal)
+local soFotos = false
+local function atualizarBusca()
+    local termo = string.lower(busca.Text)
+    local quantidade = 0
+    filtro.Text = soFotos and "Com foto: SIM" or "Com foto: NÃO"
+    natal.Text = soNatal and "Natal: SIM" or "Natal: NÃO"
+    for _, linha in ipairs(lista:GetChildren()) do
+        if linha:IsA("Frame") then
+            local texto, imagem = linha:FindFirstChildOfClass("TextLabel"), linha:FindFirstChildOfClass("ImageLabel")
+            local corresponde = texto and string.find(string.lower(texto.Text), termo, 1, true) ~= nil
+            linha.Visible = not not (corresponde and (not soNatal or petsNatal[linha.Name]) and (not soFotos or (imagem and imagem.Image ~= "")))
+            if linha.Visible then quantidade = quantidade + 1 end
+        end
+    end
+    contagem.Text = quantidade .. " / " .. #pets .. " bichos"
+    lista.CanvasSize = UDim2.fromOffset(0, quantidade * 72)
+    lista.CanvasPosition = Vector2.new(0, 0)
+end
+busca:GetPropertyChangedSignal("Text"):Connect(atualizarBusca)
+filtro.Activated:Connect(function() soFotos = not soFotos; atualizarBusca() end)
+natal.Activated:Connect(function() soNatal = not soNatal; atualizarBusca() end)
+atualizarBusca()
+
+-- Atalhos extras de busca por raridade.
+lista.Size = UDim2.new(1, -16, 1, -174)
+local atalhos = {{"Todos", ""}, {"Divine", "Divine"}, {"Eternal", "Eternal"}, {"Secret", "Secret"}, {"Cosmic", "Cosmic"}}
+for indice, item in ipairs(atalhos) do
+    local botao = Instance.new("TextButton")
+    botao.Name = "Atalho" .. item[1]
+    botao.Size = UDim2.new(0.2, -3, 0, 36)
+    botao.Position = UDim2.new((indice - 1) * 0.2, 2, 1, -40)
+    botao.BackgroundColor3 = Color3.fromRGB(255, 46, 53)
+    botao.TextColor3 = Color3.new(1, 1, 1)
+    botao.TextSize = 11
+    botao.Text = item[1]
+    botao.Parent = painel
+    Instance.new("UICorner", botao)
+    botao.Activated:Connect(function() soNatal = false; busca.Text = item[2]; atualizarBusca() end)
+end
+
+-- Atualizacao 17: guia e traducao parcial, para experiencia propria.
+-- Fontes comunitarias: https://eggping.com/new e https://eggping.com/pt/secrets/flints-mine
+local guia = Instance.new("Frame")
+guia.Name = "GuiaNatal"
+guia.Size = UDim2.new(1, -16, 1, -50)
+guia.Position = UDim2.fromOffset(8, 44)
+guia.BackgroundColor3 = Color3.fromRGB(30, 29, 36)
+guia.Visible = false
+guia.ZIndex = 4
+guia.Parent = painel
+Instance.new("UICorner", guia)
+local rolagemGuia = Instance.new("ScrollingFrame")
+rolagemGuia.Position = UDim2.fromOffset(9, 5)
+rolagemGuia.Size = UDim2.new(1, -18, 1, -50)
+rolagemGuia.BackgroundTransparency = 1
+rolagemGuia.ScrollBarThickness = 4
+rolagemGuia.CanvasSize = UDim2.fromOffset(0, 540)
+rolagemGuia.ZIndex = 5
+rolagemGuia.Parent = guia
+local textoGuia = Instance.new("TextLabel")
+textoGuia.Size = UDim2.new(1, -6, 0, 530)
+textoGuia.Position = UDim2.fromOffset(0, 0)
+textoGuia.BackgroundTransparency = 1
+textoGuia.TextColor3 = Color3.new(1, 1, 1)
+textoGuia.TextSize = 12
+textoGuia.TextWrapped = true
+textoGuia.TextXAlignment = Enum.TextXAlignment.Left
+textoGuia.TextYAlignment = Enum.TextYAlignment.Top
+textoGuia.ZIndex = 5
+textoGuia.Text = "ATUALIZACAO 17 - NATAL\n\nEntre no portal do Mundo de Natal. Existem tres areas: Reino do Quebra-Nozes, Floresta de Bengalas Doces e Vila de Natal.\n\nDerrote monstros para receber Sinos Amaldicoados. O Ovo de Natal custa 1.500 sinos. Junte 500.000 no total para desbloquear Frosted Sovereign.\n\nMINA DO FLINT\nFale com Flint e encontre Pepper. Cave 20 minhocas de goma, pegue a bomba e mostre a Flint para abrir a mina. Venda minerios por Bengalas Doces.\n\nO elevador custa 750 bengalas. A Mutacao Bengala custa 3.000 e rende x3. Ha tambem calendario de 14 dias.\n\nFonte: guia comunitario eggPing; dados podem mudar."
+textoGuia.Parent = rolagemGuia
+local fecharGuia = Instance.new("TextButton")
+fecharGuia.Name = "FecharGuia"
+fecharGuia.Position = UDim2.new(0, 9, 1, -40)
+fecharGuia.Size = UDim2.new(1, -18, 0, 3
