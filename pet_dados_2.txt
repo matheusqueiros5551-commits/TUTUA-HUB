@@ -1,0 +1,95 @@
+Borealis Jellyfish|$900M/s|Secret
+Photon Gecko|$900M/s|Secret
+Skeletal Giant Sloth|$900M/s|Secret
+Void Serpent|$900M/s|Eternal
+Gorilla King|$880M/s|Eternal
+Eyeball Crab|$825M/s|Secret
+Ringlord|$825M/s|Secret
+Cornuclaw|$800M/s|Secret
+Frosthorn Beast|$800M/s|Eternal
+Shattered Drake|$800M/s|Eternal
+Zombified Pumpkin Fiend|$800M/s|Secret
+Skeletal Terrorbird|$750M/s|Secret
+Starry Fox|$750M/s|Secret
+Terra Snapper|$750M/s|Eternal
+Stormflutter|$700M/s|Secret
+Mecha Crocodon|$680M/s|Monster
+Moonveil Lynx|$650M/s|Secret
+Ember Dragon|$600M/s|Secret
+Luminous Abyss Shark|$600M/s|Secret
+Mecha Chompa|$600M/s|Secret
+Oni Tiger|$600M/s|Eternal
+Toxic Crocodile|$600M/s|Secret
+Skeletal Glyptodon|$550M/s|Secret
+Wicked Tinsel|$550M/s|Secret
+Hazardhog|$500M/s|Eternal
+Krakenoid|$500M/s|Monster
+Luminous Spirit Manta|$500M/s|Secret
+Nuceodile|$500M/s|Secret
+World Eater|$500M/s|Eternal
+BloodBloom|$450M/s|Secret
+Grave Cerberus|$450M/s|Secret
+Volt Platypus|$450M/s|Secret
+Depths Riptide Octopus|$430M/s|Cosmic
+Centaur|$350M/s|Secret
+Luminous Spike|$350M/s|Secret
+Pumpkin Golem|$350M/s|Secret
+RazorFang|$350M/s|Secret
+Sharkodile|$350M/s|Secret
+Mecha Crawler|$320M/s|Monster
+Dunkleosteus|$300M/s|Secret
+Flarefish|$300M/s|Cosmic
+General Nutcracker|$300M/s|Eternal
+Ghost Reaper|$300M/s|Eternal
+Vespera|$300M/s|Secret
+Experiment #001|$285M/s|Secret
+Eternal Lunar Dragon|$250M/s|Eternal
+Quartzback|$250M/s|Cosmic
+Race Cheetah|$250M/s|Secret
+Gargoyle|$225M/s|Secret
+Pure Jellyfish|$225M/s|Secret
+Mutant Shark|$215M/s|Secret
+Tempest Bull|$215M/s|Eternal
+Electric Eel|$200M/s|Secret
+Mosasaurus|$180M/s|Eternal
+Arctic Ram|$175M/s|Cosmic
+Canefang|$175M/s|Secret
+Glacialguana|$175M/s|Cosmic
+Glacier Elk|$175M/s|Cosmic
+Three Headed Chicken|$165M/s|Cosmic
+Jitterbug|$155M/s|Secret
+Mecha Froggo|$155M/s|Monster
+Hexed Pumpkin|$150M/s|Cosmic
+Shardwing|$145M/s|Secret
+Stag|$145M/s|Secret
+Redmaw|$140M/s|Cosmic
+El Maja|$130M/s|Eternal
+Void Dragon|$120M/s|Eternal
+Strawberry Elephant|$110M/s|Brainrot
+Drilla|$100M/s|Cosmic
+Jellynova|$100M/s|Cosmic
+Lava Dragon|$100M/s|Eternal
+Polar Waddle|$90M/s|Cosmic
+Spirit Panda|$90M/s|Cosmic
+Phoenix|$85M/s|Eternal
+Graveyard Brute|$75M/s|Secret
+Ice Dragon|$65M/s|Eternal
+Cosmic Dragon|$60M/s|Secret
+Glacier Claw|$60M/s|Cosmic
+Glacier Walrus|$60M/s|Cosmic
+Mawbreaker|$60M/s|Secret
+Shardsnout|$60M/s|Cosmic
+Nutcracker Conductor|$55M/s|Secret
+Glacigon|$50M/s|Cosmic
+Cosmic Skeleton Boss|$45M/s|Secret
+Mecha Scorpio|$45M/s|Monster
+Thundercoil|$42M/s|Secret
+Stormclaw Wolf|$36M/s|Secret
+Mystaroo|$35M/s|Secret
+Scorched Dragon|$35M/s|Secret
+Tralaledon|$32M/s|Secret
+Astral Jackalope|$30M/s|Cosmic
+Chef Crumble|$30M/s|Cosmic
+Crocodon|$30M/s|Monster
+Haunted Scorpio|$30M/s|Cosmic
+Toucax|$30M/s|Cosmic
