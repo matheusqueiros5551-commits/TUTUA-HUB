@@ -1,0 +1,95 @@
+Koi|$12M/s|Cosmic
+Cthulhu|$3B/s|Divine
+Axolotl|$2.8K/s|Legendary
+Fox|$180/s|Epic
+Chicken|$1/s|Common
+Gingerbread Dragon|$50B/s|Divine
+Doom Tiger|$45B/s|Divine
+Prismatic Behemoth|$40B/s|Divine
+Ancient Aurora Dragon|$35B/s|Divine
+King Prismtusk|$30B/s|Divine
+Frosted Sovereign|$27B/s|Divine
+Golden Tyrant|$25B/s|Divine
+Nightclaw|$25B/s|Divine
+Xenorath|$25B/s|Divine
+Prismare|$20B/s|Divine
+The Abominable|$20B/s|Divine
+Titan Zero|$20B/s|Divine
+Headless Horseman|$17B/s|Divine
+Fractal Frost|$16B/s|Divine
+Sapphire Leviathan|$15B/s|Divine
+Spirit World Guardian|$15B/s|Divine
+Voidseer Pumpkin|$14B/s|Divine
+Zombified Bone Emperor|$14B/s|Divine
+King Gobble|$13.5B/s|Divine
+Cursed Monarch|$12.5B/s|Divine
+Obsidian Rex|$12.5B/s|Divine
+Skeletal Sabertooth|$9B/s|Divine
+Nebuloth Kraken|$8.5B/s|Divine
+Pumpkin King|$8.5B/s|Divine
+Frostbite Wyvern|$8B/s|Eternal
+Royal Skywhale|$8B/s|Divine
+Bone Emperor|$7.5B/s|Divine
+Boreal Coil|$7.5B/s|Eternal
+Mecha Scrambler|$7.5B/s|Divine
+Strange Racoon|$7.5B/s|Eternal
+Aetheron|$6.9B/s|Divine
+Luminous Cthulhu|$6.5B/s|Divine
+Zombified Phantom Dragon|$6B/s|Eternal
+Arctic Dragon|$5.5B/s|Eternal
+Abyssjaw|$5B/s|Eternal
+ArchAngel|$5B/s|Divine
+Bergserker|$5B/s|Eternal
+Frost Leopardess|$5B/s|Eternal
+Frostbite|$5B/s|Eternal
+Rimeback|$5B/s|Secret
+Sabertooth|$5B/s|Divine
+Stormlord Titan|$5B/s|Eternal
+World Burner|$5B/s|Divine
+Acid Raptor|$4B/s|Eternal
+Amber Minotaur|$4B/s|Eternal
+Mecha Dreadscale|$4B/s|Monster
+Octophant|$4B/s|Divine
+Pinecrest Turtle|$4B/s|Eternal
+Skeletal Gigantus|$4B/s|Eternal
+Tree Spirit|$4B/s|Eternal
+Zombified Grave Cerberus|$4B/s|Eternal
+Gorillastein|$3.5B/s|Eternal
+Pumpkin Brute|$3.5B/s|Eternal
+Shattered Colossus|$3.5B/s|Divine
+Burnin' Shell|$3.2B/s|Eternal
+Engine Snail|$3B/s|Eternal
+Nightflame|$3B/s|Divine
+Project Nemesis|$3B/s|Eternal
+Spectral Prowler|$3B/s|Secret
+Viridian Prowler|$3B/s|Eternal
+Tideler|$2.8B/s|Secret
+Luminous Terra Snapper|$2.5B/s|Eternal
+Pink Dragon Experiment #010|$2.5B/s|Eternal
+Skeletal Dunkleosteus|$2.5B/s|Eternal
+Soul Phantom|$2.5B/s|Eternal
+Celestial Sunlion|$2B/s|Eternal
+Dreadscale|$2B/s|Monster
+Dreadstinger|$2B/s|Eternal
+Glacierfin|$2B/s|Secret
+Glacierhorn Rhino|$2B/s|Secret
+Iceroot Boar|$2B/s|Secret
+Equinox|$1.8B/s|Eternal
+Kitsune|$1.8B/s|Divine
+Luminous Electric Eel|$1.75B/s|Eternal
+Shelltide Voyager|$1.6B/s|Eternal
+Ghost Fish|$1.5B/s|Eternal
+Mapleleaf Moose|$1.5B/s|Eternal
+Nuclear Mantis|$1.5B/s|Eternal
+Phantom Dragon|$1.5B/s|Eternal
+Zombified Tombstone Bear|$1.4B/s|Secret
+Pegasus|$1.3B/s|Eternal
+Skeleton Horse|$1.3B/s|Eternal
+Werewolf|$1.3B/s|Secret
+Archdemon Dragon|$1.25B/s|Divine
+Aurora Stag|$1.2B/s|Secret
+Zombified Night Fang|$1.1B/s|Secret
+Gigantus|$1B/s|Eternal
+Mecha Krakenoid|$1B/s|Monster
+Rhinobear|$1B/s|Eternal
+Unicorn|$1B/s|Divine
