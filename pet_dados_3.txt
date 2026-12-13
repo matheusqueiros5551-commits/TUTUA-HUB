@@ -1,0 +1,95 @@
+Demon Hound|$25M/s|Cosmic
+Holy Peacock|$25M/s|Cosmic
+Shadow Dragon|$25M/s|Mythic
+Spiderpig|$25M/s|Cosmic
+T-Rex|$25M/s|Secret
+Bomboclat Crocolat|$20M/s|Brainrot
+Dreadcracker|$20M/s|Cosmic
+Patchwork Imp|$20M/s|Cosmic
+Phantom Banshee|$20M/s|Cosmic
+Rhinotaur|$17.5M/s|Cosmic
+Imp|$16M/s|Cosmic
+Race Bird|$16M/s|Cosmic
+Sacred Moth|$16M/s|Cosmic
+Kraken|$15M/s|Secret
+Ring Guard|$15M/s|Secret
+Stormbeak|$15M/s|Cosmic
+Wendigo|$15M/s|Secret
+Chimney Spirit|$14M/s|Cosmic
+Citadel Snail #007|$12.5M/s|Mythic
+Mindtail Fox|$12.5M/s|Cosmic
+Stacked Turtle|$12M/s|Cosmic
+Mantaris|$11M/s|Cosmic
+Crusabull|$10M/s|Cosmic
+Hollyhare|$9M/s|Cosmic
+Opal Emperor|$9M/s|Cosmic
+Cerberus|$8M/s|Secret
+Shattered Ram|$8M/s|Cosmic
+Elfin Menace|$7.5M/s|Cosmic
+Snowy Owl|$7.5M/s|Cosmic
+Cloudcurler|$6M/s|Cosmic
+Tombstone Bear|$6M/s|Cosmic
+Baby Aurora Dragon|$5M/s|Legendary
+Frost Finch|$5M/s|Mythic
+Tundra Ox|$5M/s|Mythic
+Yeti|$5M/s|Secret
+Crowshade|$4.5M/s|Mythic
+Bloomspire|$4M/s|Mythic
+Giant Sloth|$4M/s|Cosmic
+Executive Raccoon|$3.5M/s|Legendary
+King Snake|$3.5M/s|Secret
+Sproutling|$3.5M/s|Legendary
+Acornelius|$3M/s|Mythic
+Lab Rat|$3M/s|Legendary
+Mr. Snowball|$3M/s|Cosmic
+Musical Ladybug|$3M/s|Secret
+Scarecrow|$3M/s|Cosmic
+Spirit Knight|$3M/s|Cosmic
+Abyss Shark|$2.5M/s|Cosmic
+Enchanted Bluejay|$2.5M/s|Mythic
+Frostwing Owl|$2.5M/s|Mythic
+Shroom Crab|$2.5M/s|Cosmic
+Midnight Mimic|$2.35M/s|Secret
+Frostwick Lantern|$2.25M/s|Cosmic
+Dreadclaw|$2.2M/s|Cosmic
+La Vacca Saturno Saturnita|$2.2M/s|Cosmic
+Radcoon|$2.2M/s|Cosmic
+Ostrich|$2.15M/s|Secret
+Vexlet|$2M/s|Mythic
+Amethyst Runebear|$1.95M/s|Secret
+Thundercrab|$1.9M/s|Cosmic
+Hellhound|$1.8M/s|Cosmic
+Toxic Hedgehog|$1.75M/s|Secret
+Stormbreaker Rhino|$1.7M/s|Cosmic
+Toadstool|$1.6M/s|Mythic
+67|$1.55M/s|Secret
+Bronto|$1.5M/s|Cosmic
+Crawler|$1.5M/s|Monster
+Riptide Octopus|$1.5M/s|Cosmic
+Bowbox|$1.4M/s|Mythic
+Abyss Overlord|$1.25M/s|Secret
+Frogfly|$1.25M/s|Mythic
+Toro|$1.25M/s|Mythic
+Winged Lamb|$1.25M/s|Mythic
+Petal Beetle|$1.2M/s|Mythic
+Triceratops|$1.2M/s|Cosmic
+Bell Scream|$1M/s|Mythic
+Beluga Whale|$850K/s|Cosmic
+Mangolini Parrochini|$800K/s|Brainrot
+Race Lizard|$800K/s|Mythic
+Bladehide|$750K/s|Mythic
+Flurry Hare|$700K/s|Legendary
+Whale Shark|$700K/s|Cosmic
+Uncoiled Armadillo|$625K/s|Cosmic
+Mimic Chest|$600K/s|Legendary
+Ventinal|$585K/s|Cosmic
+Bloomfin|$550K/s|Legendary
+Sir Peppermint|$500K/s|Mythic
+Red Panda|$450K/s|Mythic
+Shardling|$450K/s|Mythic
+Wheel Hamster|$450K/s|Mythic
+Biohazard Toad|$400K/s|Mythic
+King Mammoth|$400K/s|Cosmic
+Prism Gecko|$350K/s|Legendary
+Hooded Gerbil|$300K/s|Legendary
+Royal Sphinx|$280K/s|Cosmic
