@@ -143,6 +143,7 @@ contagem.BackgroundTransparency = 1
 contagem.TextColor3 = Color3.new(1, 1, 1)
 contagem.TextSize = 13
 contagem.Parent = painel
+contagem.Visible = false -- solicitado: esconder a quantidade de bichos
 local soFotos = false
 local function atualizarBusca()
     local termo = string.lower(busca.Text)
