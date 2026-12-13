@@ -1,0 +1,95 @@
+Jadefin Swordfish|$250K/s|Mythic
+Jinglebug|$250K/s|Legendary
+Candlefang|$225K/s|Mythic
+Flame Sprite|$225K/s|Legendary
+Light Dove|$225K/s|Legendary
+Leviathan|$220K/s|Cosmic
+Riftwing|$220K/s|Mythic
+Nibbles #013|$185K/s|Cosmic
+Cosmic Gorilla|$180K/s|Mythic
+Toxic Rat|$180K/s|Mythic
+Coffin Crawler|$175K/s|Legendary
+Prince Squeak|$175K/s|Mythic
+Night Fang|$160K/s|Mythic
+Sparkfield|$160K/s|Mythic
+Darkhowl|$150K/s|Mythic
+Volt Giraffe|$150K/s|Mythic
+Race Seahorse|$140K/s|Legendary
+Crustacia|$130K/s|Legendary
+Gift Trap|$125K/s|Mythic
+Ankylosaurus|$120K/s|Mythic
+Eye Bat #021|$115K/s|Legendary
+Terrorbird|$110K/s|Mythic
+Sludeskipper|$100K/s|Mythic
+Spideron|$95K/s|Legendary
+Gingerbread Bella|$80K/s|Legendary
+Hollow Bat|$80K/s|Mythic
+Orca|$80K/s|Mythic
+Nightglide|$75K/s|Legendary
+Spirit Manta|$75K/s|Mythic
+Salamander|$74K/s|Legendary
+Jokur|$65K/s|Legendary
+Chillin Chilli|$55K/s|Mythic
+Rubyhorn Beetle|$55K/s|Legendary
+Froggo|$50K/s|Monster
+Voidmaw|$50K/s|Mythic
+Mammoth|$42K/s|Mythic
+Belula Beluga|$40K/s|Brainrot
+Jesterpop|$40K/s|Legendary
+Nimbus|$35K/s|Legendary
+Pumpkin Fiend|$35K/s|Legendary
+Sabertooth Tiger|$35K/s|Mythic
+Captain Wags|$30K/s|Legendary
+Cosmic Gecko|$30K/s|Legendary
+Void Angler|$30K/s|Legendary
+Tiger|$28K/s|Mythic
+Spark Pug|$26K/s|Legendary
+Gingerman|$25K/s|Legendary
+Glyptodon|$22.5K/s|Legendary
+Stormstring|$22.5K/s|Legendary
+Pterodactyl|$22K/s|Legendary
+Spider|$22K/s|Mythic
+Scorpion|$18.5K/s|Mythic
+Candy Corn|$17.5K/s|Legendary
+Sand Spider|$16K/s|Mythic
+Shark|$15K/s|Legendary
+Spike|$15K/s|Legendary
+Lava Iguana|$11K/s|Legendary
+Rift Eye|$11K/s|Legendary
+Scorpio|$10K/s|Monster
+Flaming Bull|$9.5K/s|Legendary
+Polar Bear|$7K/s|Legendary
+Orangutini Ananassini|$5.5K/s|Legendary
+Bubblelord|$5.4K/s|Epic
+Gorilla|$4.8K/s|Legendary
+Crane|$4K/s|Epic
+Snake|$3.6K/s|Legendary
+Whiskers|$2K/s|Epic
+Brr Brr Patapim|$1.8K/s|Legendary
+Centapede|$1.5K/s|Epic
+Flurry Gnome|$1.4K/s|Epic
+Thunderwool|$1.3K/s|Epic
+Swordfish|$1.1K/s|Epic
+Lava Frog|$850/s|Epic
+Walrus|$600/s|Epic
+Crocodile|$420/s|Epic
+Bananita Dolphinita|$400/s|Brainrot
+Tob Tobi Tob Tob|$325/s|Epic
+Swan|$320/s|Epic
+Dodo|$280/s|Rare
+Trulimero Trulicina|$260/s|Epic
+Bear|$240/s|Epic
+Parrotfish|$220/s|Rare
+Lava Gecko|$180/s|Rare
+Penguin|$140/s|Rare
+Toucan|$110/s|Rare
+Tung Tung Sahur|$100/s|Brainrot
+Chimpanzee|$90/s|Rare
+Camel|$75/s|Rare
+Turtle|$60/s|Rare
+Raccoon|$45/s|Rare
+Burrowing Owl|$35/s|Rare
+Fennec|$18/s|Uncommon
+Catfish|$12/s|Uncommon
+Bird|$8/s|Uncommon
+Jerboa|$6/s|Common
