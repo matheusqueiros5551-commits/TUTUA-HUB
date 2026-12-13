@@ -1,0 +1,95 @@
+tColor3 = Color3.new(1, 1, 1)
+fechar.TextSize = 20
+fechar.Parent = painel
+fechar.Activated:Connect(function() gui:Destroy() end)
+
+local lista = Instance.new("ScrollingFrame")
+lista.Position = UDim2.fromOffset(8, 45)
+lista.Size = UDim2.new(1, -16, 1, -53)
+lista.BackgroundTransparency = 1
+lista.ScrollBarThickness = 5
+lista.CanvasSize = UDim2.fromOffset(0, #pets * 72)
+lista.Parent = painel
+local layout = Instance.new("UIListLayout")
+layout.Padding = UDim.new(0, 4)
+layout.Parent = lista
+
+for _, pet in ipairs(pets) do
+    local linha = Instance.new("Frame")
+    linha.Name = pet[1]
+    linha.Size = UDim2.new(1, -5, 0, 68)
+    linha.BackgroundColor3 = Color3.fromRGB(30, 29, 36)
+    linha.Parent = lista
+    Instance.new("UICorner", linha)
+
+    local imagem = Instance.new("ImageLabel")
+    imagem.Size = UDim2.fromOffset(58, 58)
+    imagem.Position = UDim2.fromOffset(5, 5)
+    imagem.BackgroundColor3 = Color3.fromRGB(45, 44, 50)
+    imagem.Image = pet[4]
+    imagem.Parent = linha
+    Instance.new("UICorner", imagem)
+    if pet[4] == "" then
+        local aviso = Instance.new("TextLabel")
+        aviso.Size = UDim2.fromScale(1, 1)
+        aviso.BackgroundTransparency = 1
+        aviso.Text = "SEM\nFOTO"
+        aviso.TextColor3 = Color3.new(1, 1, 1)
+        aviso.TextSize = 10
+        aviso.Parent = imagem
+    end
+
+    local texto = Instance.new("TextLabel")
+    texto.Position = UDim2.fromOffset(72, 0)
+    texto.Size = UDim2.new(1, -77, 1, 0)
+    texto.BackgroundTransparency = 1
+    texto.TextXAlignment = Enum.TextXAlignment.Left
+    texto.TextColor3 = Color3.new(1, 1, 1)
+    texto.TextSize = 14
+    texto.Font = Enum.Font.Gotham
+    texto.Text = pet[1] .. "\n" .. pet[3] .. "  |  " .. pet[2]
+    texto.Parent = linha
+end
+
+-- Melhorias adicionadas ao catálogo; código anterior preservado.
+lista.Position = UDim2.fromOffset(8, 120)
+lista.Size = UDim2.new(1, -16, 1, -128)
+local busca = Instance.new("TextBox")
+busca.Name = "Busca"
+busca.Position = UDim2.fromOffset(8, 44)
+busca.Size = UDim2.new(1, -16, 0, 32)
+busca.BackgroundColor3 = Color3.fromRGB(45, 20, 20)
+busca.TextColor3 = Color3.new(1, 1, 1)
+busca.PlaceholderText = "Buscar nome, raridade ou renda"
+busca.ClearTextOnFocus = false
+busca.Text = ""
+busca.TextSize = 14
+busca.Parent = painel
+Instance.new("UICorner", busca)
+local filtro = Instance.new("TextButton")
+filtro.Name = "FiltroFotos"
+filtro.Position = UDim2.fromOffset(8, 80)
+filtro.Size = UDim2.fromOffset(110, 32)
+filtro.BackgroundColor3 = Color3.fromRGB(255, 46, 53)
+filtro.TextColor3 = Color3.new(1, 1, 1)
+filtro.TextSize = 13
+filtro.Parent = painel
+Instance.new("UICorner", filtro)
+local contagem = Instance.new("TextLabel")
+contagem.Name = "Contagem"
+contagem.Position = UDim2.fromOffset(124, 80)
+contagem.Size = UDim2.new(1, -132, 0, 32)
+contagem.BackgroundTransparency = 1
+contagem.TextColor3 = Color3.new(1, 1, 1)
+contagem.TextSize = 13
+contagem.Parent = painel
+contagem.Visible = false -- solicitado: esconder a quantidade de bichos
+-- Atualizacao 17: filtro com os pets reportados por eggPing, 12/12/2026.
+local petsNatal = { ["Flurry Gnome"] = true, ["Captain Wags"] = true, ["Prince Squeak"] = true, ["Frostwick Lantern"] = true, ["Nutcracker Conductor"] = true, ["General Nutcracker"] = true, ["Jinglebug"] = true, ["Bowbox"] = true, ["Chef Crumble"] = true, ["Borealis Jellyfish"] = true, ["Pinecrest Turtle"] = true, ["Fractal Frost"] = true, ["Gingerbread Bella"] = true, ["Sir Peppermint"] = true, ["Hollyhare"] = true, ["Chimney Spirit"] = true, ["Canefang"] = true, ["Frosthorn Beast"] = true, ["Gingerman"] = true, ["Gift Trap"] = true, ["Mr. Snowball"] = true, ["Dreadcracker"] = true, ["Wicked Tinsel"] = true, ["Tree Spirit"] = true, ["Frosted Sovereign"] = true, ["Elfin Menace"] = true }
+local soNatal = false
+local natal = Instance.new("TextButton")
+natal.Name = "FiltroNatal"
+natal.Position = UDim2.fromOffset(124, 80)
+natal.Size = UDim2.fromOffset(110, 32)
+natal.BackgroundColor3 = Color3.fromRGB(255, 46, 53)
+natal.TextColor3 = Color3.new(1
