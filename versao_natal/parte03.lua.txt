@@ -1,0 +1,55 @@
+lnEpsEQA2lzTyfPhOP3FQKVUUmPb/YdT9l2jSScbKTsbNOwbQrpmBJahiYLTyoCOpn1qtZFIMBPK6XNVVq3cNGXBnQhphTyj4rfiRGYlfAusNr+OEFUPdooLxsFqsUqKQGDMFmHsSsbPQEPcabPUushr3WHLuLdeTsbGDBsB1PIK3LMZlc6AwEvrGLpVeEmEgBpGlE3YlS4nrXis4B8kTBugLdRk/BMBpZ+YCX3tFsOaolsFHHHYMs3r9n9cOGWgBZ8HqYetYEJouE2ogBXs0PSpUYDWOtFgZV8YmacFbMsfrZkEnMYVOtshup5ZgGFG0ZTthoNoeovE5crHMH0NGc6t4gqn3YZPufPt/tjoQBTRAjtRbYYEgIfaCtRsUKGFbBQguaVa4uan9hooaW6uhtZl4tmksIbZ8BtSbaut/tSSPLMtON+TDX2A0truoFFoSUAFOlKPMu6s5HoFucYcfioFjtFuQogIOYnPdcYFWQaPvvCuAnWtkE5LELGSLInEgkGFAuJdQi9HHmuBTkfBkcRdNuil4fCXMKcsxvpEwuBvXERguH3ebobG/t3u7EQcOBhNpbgI0ktv6tivyoQtMpOFcG5wCA1vKwFogIrI+ETIudft/gZNnBmB0pmkAcCvqFFHTJqIKc2AxAzE+uImBhLW1gOwluxsUZeGBOQIfE/wsn9ELBmmupxQ3rsTnwNvWoQGmGPPSTKhkemwdEQVbGTbxv4lDwzl4PTZIPcI4k6xMFFBEZIS0m6IvxTEQJETrJoRAUEBmTWvJv7tKPSFZXdU4ftw8ofE5YkGqmDI+fzuPwOE5FTwYFvFek5J7wMxkNDLJQDkzVnwcxkXAnJF/c2d8gFx8wEw9ogYQGYYBlCRtxFKMswHHGrBpuVgexagrbMGXG+A5yLvVxsVkShhjFaUlW3XrxruCAKjrEnj2kpXhycBPMtaVvfxkxHBnSOtWLXyivLE5pKGTmKH9YMyUIkQiguYdA3A0ysvzBKBvBrbaY3zOoQliQPKszXSOh4yUBSB1M4XdP2ksO+zcvxyNnZsIfNaWtRrvAKf3frXXxjn0n9u+GHoBAyyUsvEVLtz6PIGJtFtHtJWGSbBwNXz/zmykHTLxcKy/x0HnbmH/BGGRjobbzVogKSN1KfZYTxb6yUBDORgJH/gkNLGt0Wxte0WWvH0l0Iytf3GUvtQ5xzzniRZZSiEuxkxOkgPzkAA20mylFVfrdD0+SmbAZuSQJ80+YXuuL4fgdfJv0+BQK/YnIYa/d7z40svzaQiUdpzHjYSPfYKw0eguYJXTfYL01Jgubgyek6zHtpIv1Jbhxi0+oogcBJejH+gPAx0+wXGTyFgF1J1elfuxztv9TbJnd5o3KY1P1Yw+giUQnKLz0+y1VeYbs90v14ILs9Fi2LyMykd5wgNFGYX2MzzNFCFEcXPqyqPMEt0+pxEhFztFFDjzLnoUTz0+tmF9NOPL1XPX2nNIX/g/UQueH9FEeT2s2MogbY3EG2UJyi2yv8swYIJoRTQjr72x2+q5iUU/rcTyAz3XjzvmvoTy162mqNgbLtfLKvFj3lEQhahct+3sjMkOZkO/cC3xkpLnV9H9wJBsvc36ugWOkSFekUNyUhBiFvV3s+4G4Iq9cBA13xvlIucBFB29xUjOc54UB8OQFYiRPkSONpGXx4EVEPH0ErZK33UmG/u53xueX/Eo3iwUEb4bEi10LtvGWYwr4yE3F6E0ejPuAx4rEJ4zsPjefYRt464cO8pn5KJnIkEUk04BEJ0BkVliZRBuB6ksgw5IEi0fNpLhTn5biRmGJs4n5C47tKoKG+F05hd54uwapoxYb65hBGE0EhBjwlEbtuFtVJv0B03iEF55GP57FQNIlBKv6BYmu/FRWGFWTDMYht6KFqUNR5fgA06Q583pPv6X6EFrkA6bBu"
+local alfabeto = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+local tabela, mapa = {}, {}
+for i = 0, 255 do tabela[i] = string.char(i) end
+for i = 1, #alfabeto do mapa[alfabeto:sub(i, i)] = i - 1 end
+local anterior, proximo, partes = nil, 256, {}
+for i = 1, #compactado, 2 do
+    local codigo = mapa[compactado:sub(i,i)] * 64 + mapa[compactado:sub(i+1,i+1)]
+    local atual = tabela[codigo]
+    if not atual and codigo == proximo and anterior then atual = anterior .. anterior:sub(1,1) end
+    assert(atual, "Dados do catalogo invalidos")
+    partes[#partes + 1] = atual
+    if anterior and proximo < 4096 then
+        tabela[proximo] = anterior .. atual:sub(1,1)
+        proximo = proximo + 1
+    end
+    anterior = atual
+end
+local dados = table.concat(partes)
+local icones = { Chicken = "rbxassetid://87733160598688", Axolotl = "rbxassetid://84193700181481" }
+-- IDs acima não verificados: preservados apenas para conferência, não para exibição.
+local usarIconesNaoVerificados = false
+local pets = {}
+for linha in dados:gmatch("[^\n]+") do
+    local nome, valor, raridade = linha:match("^([^|]+)|([^|]+)|([^|]+)$")
+    if nome then table.insert(pets, {nome, valor, raridade, (usarIconesNaoVerificados and icones[nome]) or ""}) end
+end
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "TutuaCatalogo"
+gui.ResetOnSpawn = false
+gui.Parent = playerGui
+
+local painel = Instance.new("Frame")
+painel.Size = UDim2.fromOffset(320, 360)
+painel.Position = UDim2.new(0.5, -160, 0.5, -180)
+painel.BackgroundColor3 = Color3.fromRGB(14, 14, 16)
+painel.Parent = gui
+Instance.new("UICorner", painel)
+
+local titulo = Instance.new("TextLabel")
+titulo.Size = UDim2.new(1, -45, 0, 42)
+titulo.BackgroundTransparency = 1
+titulo.Text = "TUTUA HUB - BICHOS"
+titulo.TextColor3 = Color3.fromRGB(255, 46, 53)
+titulo.Font = Enum.Font.GothamBold
+titulo.TextSize = 17
+titulo.Parent = painel
+
+local fechar = Instance.new("TextButton")
+fechar.Size = UDim2.fromOffset(40, 40)
+fechar.Position = UDim2.new(1, -40, 0, 0)
+fechar.BackgroundTransparency = 1
+fechar.Text = "X"
+fechar.Tex
