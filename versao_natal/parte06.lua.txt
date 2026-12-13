@@ -1,0 +1,74 @@
+2)
+fecharGuia.Text = "Fechar guia"
+fecharGuia.BackgroundColor3 = Color3.fromRGB(255, 46, 53)
+fecharGuia.TextColor3 = Color3.new(1, 1, 1)
+fecharGuia.TextSize = 14
+fecharGuia.ZIndex = 5
+fecharGuia.Parent = guia
+fecharGuia.Activated:Connect(function() guia.Visible = false end)
+titulo.Size = UDim2.new(1, -120, 0, 42)
+local abrirGuia = Instance.new("TextButton")
+abrirGuia.Name = "AbrirGuia"
+abrirGuia.Position = UDim2.new(1, -112, 0, 6)
+abrirGuia.Size = UDim2.fromOffset(68, 30)
+abrirGuia.BackgroundColor3 = Color3.fromRGB(255, 46, 53)
+abrirGuia.TextColor3 = Color3.new(1, 1, 1)
+abrirGuia.TextSize = 13
+abrirGuia.Text = "Guia"
+abrirGuia.Parent = painel
+abrirGuia.Activated:Connect(function() guia.Visible = not guia.Visible end)
+
+-- Tradutor de frases exatas. Ativar apenas em experiencia propria; nao traduz tudo.
+-- Ele altera textos locais e nao altera codigo nem textos do servidor.
+local traducoes = {
+    ["Christmas World"]="Mundo de Natal", ["Nutcracker Kingdom"]="Reino do Quebra-Nozes",
+    ["Candycane Forest"]="Floresta de Bengalas Doces", ["Christmas Village"]="Vila de Natal",
+    ["Krampus Castle"]="Castelo do Krampus", ["Christmas Egg"]="Ovo de Natal",
+    ["Cursed Bells"]="Sinos Amaldicoados", ["Candy Canes"]="Bengalas Doces",
+    ["Flint's Mine"]="Mina do Flint", ["The Old Cave"]="A Caverna Antiga",
+    ["Advent Calendar"]="Calendário do Advento", ["Candycane Mutation"]="Mutação de Bengala Doce",
+    ["Gummy Worms"]="Minhocas de Goma", ["Power the elevator"]="Ativar o elevador",
+    ["Show Flint the bomb first!"]="Mostre a bomba ao Flint primeiro!",
+    ["Aim for the crossed boards!"]="Mire nas tábuas cruzadas!",
+    ["Bag full! Sell your resources to Flint"]="Mochila cheia! Venda seus recursos ao Flint.",
+    ["Common"]="Comum", ["Uncommon"]="Incomum", ["Rare"]="Raro", ["Epic"]="Épico",
+    ["Legendary"]="Lendário", ["Mythic"]="Mítico", ["Cosmic"]="Cósmico",
+    ["Secret"]="Secreto", ["Eternal"]="Eterno", ["Divine"]="Divino",
+    ["Settings"]="Configurações", ["Shop"]="Loja", ["Inventory"]="Inventário",
+    ["Pets"]="Bichos", ["Eggs"]="Ovos", ["Quests"]="Missões",
+    ["Rewards"]="Recompensas", ["Claim"]="Resgatar", ["Close"]="Fechar",
+    ["Open"]="Abrir", ["Yes"]="Sim", ["No"]="Não", ["Buy"]="Comprar", ["Sell"]="Vender",
+}
+local botaoPT = Instance.new("TextButton")
+botaoPT.Name = "TraduzirPT"
+botaoPT.Size = UDim2.fromOffset(70, 32)
+botaoPT.Position = UDim2.fromOffset(240, 80)
+botaoPT.BackgroundColor3 = Color3.fromRGB(255, 46, 53)
+botaoPT.TextColor3 = Color3.new(1, 1, 1)
+botaoPT.TextSize = 12
+botaoPT.Text = "Ativar PT"
+botaoPT.Parent = painel
+Instance.new("UICorner", botaoPT)
+local ativado = false
+local conectados = setmetatable({}, {__mode = "k"})
+local conexoes = {}
+local function acompanharTexto(obj)
+    if conectados[obj] or not (obj:IsA("TextLabel") or obj:IsA("TextButton")) then return end
+    conectados[obj] = true
+    local function traduzir()
+        local traducao = traducoes[obj.Text]
+        if traducao then obj.Text = traducao end
+    end
+    conexoes[#conexoes + 1] = obj:GetPropertyChangedSignal("Text"):Connect(traduzir)
+    traduzir()
+end
+botaoPT.Activated:Connect(function()
+    if ativado then return end
+    ativado = true
+    botaoPT.Text = "PT ativo"
+    for _, obj in ipairs(playerGui:GetDescendants()) do acompanharTexto(obj) end
+    conexoes[#conexoes + 1] = playerGui.DescendantAdded:Connect(acompanharTexto)
+end)
+gui.Destroying:Connect(function()
+    for _, conexao in ipairs(conexoes) do conexao:Disconnect() end
+end)
