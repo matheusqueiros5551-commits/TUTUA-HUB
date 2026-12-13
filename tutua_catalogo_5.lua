@@ -163,3 +163,20 @@ end
 busca:GetPropertyChangedSignal("Text"):Connect(atualizarBusca)
 filtro.Activated:Connect(function() soFotos = not soFotos; atualizarBusca() end)
 atualizarBusca()
+
+-- Atalhos extras de busca por raridade.
+lista.Size = UDim2.new(1, -16, 1, -174)
+local atalhos = {{"Todos", ""}, {"Divine", "Divine"}, {"Eternal", "Eternal"}, {"Secret", "Secret"}, {"Cosmic", "Cosmic"}}
+for indice, item in ipairs(atalhos) do
+    local botao = Instance.new("TextButton")
+    botao.Name = "Atalho" .. item[1]
+    botao.Size = UDim2.new(0.2, -3, 0, 36)
+    botao.Position = UDim2.new((indice - 1) * 0.2, 2, 1, -40)
+    botao.BackgroundColor3 = Color3.fromRGB(100, 12, 17)
+    botao.TextColor3 = Color3.new(1, 1, 1)
+    botao.TextSize = 11
+    botao.Text = item[1]
+    botao.Parent = painel
+    Instance.new("UICorner", botao)
+    botao.Activated:Connect(function() busca.Text = item[2] end)
+end
