@@ -27,10 +27,12 @@ for i = 1, #compactado, 2 do
 end
 local dados = table.concat(partes)
 local icones = { Chicken = "rbxassetid://87733160598688", Axolotl = "rbxassetid://84193700181481" }
+-- IDs acima não verificados: preservados apenas para conferência, não para exibição.
+local usarIconesNaoVerificados = false
 local pets = {}
 for linha in dados:gmatch("[^\n]+") do
     local nome, valor, raridade = linha:match("^([^|]+)|([^|]+)|([^|]+)$")
-    if nome then table.insert(pets, {nome, valor, raridade, icones[nome] or ""}) end
+    if nome then table.insert(pets, {nome, valor, raridade, (usarIconesNaoVerificados and icones[nome]) or ""}) end
 end
 
 local gui = Instance.new("ScreenGui")
@@ -41,7 +43,7 @@ gui.Parent = playerGui
 local painel = Instance.new("Frame")
 painel.Size = UDim2.fromOffset(320, 360)
 painel.Position = UDim2.new(0.5, -160, 0.5, -180)
-painel.BackgroundColor3 = Color3.fromRGB(12, 12, 12)
+painel.BackgroundColor3 = Color3.fromRGB(14, 14, 16)
 painel.Parent = gui
 Instance.new("UICorner", painel)
 
@@ -49,7 +51,7 @@ local titulo = Instance.new("TextLabel")
 titulo.Size = UDim2.new(1, -45, 0, 42)
 titulo.BackgroundTransparency = 1
 titulo.Text = "TUTUA HUB - BICHOS"
-titulo.TextColor3 = Color3.new(1, 1, 1)
+titulo.TextColor3 = Color3.fromRGB(255, 46, 53)
 titulo.Font = Enum.Font.GothamBold
 titulo.TextSize = 17
 titulo.Parent = painel
@@ -78,14 +80,14 @@ layout.Parent = lista
 for _, pet in ipairs(pets) do
     local linha = Instance.new("Frame")
     linha.Size = UDim2.new(1, -5, 0, 68)
-    linha.BackgroundColor3 = Color3.fromRGB(100, 12, 17)
+    linha.BackgroundColor3 = Color3.fromRGB(30, 29, 36)
     linha.Parent = lista
     Instance.new("UICorner", linha)
 
     local imagem = Instance.new("ImageLabel")
     imagem.Size = UDim2.fromOffset(58, 58)
     imagem.Position = UDim2.fromOffset(5, 5)
-    imagem.BackgroundColor3 = Color3.fromRGB(35, 15, 15)
+    imagem.BackgroundColor3 = Color3.fromRGB(45, 44, 50)
     imagem.Image = pet[4]
     imagem.Parent = linha
     Instance.new("UICorner", imagem)
@@ -107,7 +109,7 @@ for _, pet in ipairs(pets) do
     texto.TextColor3 = Color3.new(1, 1, 1)
     texto.TextSize = 14
     texto.Font = Enum.Font.Gotham
-    texto.Text = pet[1] .. "  |  " .. pet[2] .. "\n" .. pet[3]
+    texto.Text = pet[1] .. "\n" .. pet[3] .. "  |  " .. pet[2]
     texto.Parent = linha
 end
 
@@ -130,7 +132,7 @@ local filtro = Instance.new("TextButton")
 filtro.Name = "FiltroFotos"
 filtro.Position = UDim2.fromOffset(8, 80)
 filtro.Size = UDim2.fromOffset(110, 32)
-filtro.BackgroundColor3 = Color3.fromRGB(100, 12, 17)
+filtro.BackgroundColor3 = Color3.fromRGB(255, 46, 53)
 filtro.TextColor3 = Color3.new(1, 1, 1)
 filtro.TextSize = 13
 filtro.Parent = painel
@@ -173,7 +175,7 @@ for indice, item in ipairs(atalhos) do
     botao.Name = "Atalho" .. item[1]
     botao.Size = UDim2.new(0.2, -3, 0, 36)
     botao.Position = UDim2.new((indice - 1) * 0.2, 2, 1, -40)
-    botao.BackgroundColor3 = Color3.fromRGB(100, 12, 17)
+    botao.BackgroundColor3 = Color3.fromRGB(255, 46, 53)
     botao.TextColor3 = Color3.new(1, 1, 1)
     botao.TextSize = 11
     botao.Text = item[1]
