@@ -25,10 +25,11 @@ for i = 1, #compactado, 2 do
     anterior = atual
 end
 local dados = table.concat(partes)
+local icones = { Chicken = "rbxassetid://87733160598688", Axolotl = "rbxassetid://84193700181481" }
 local pets = {}
 for linha in dados:gmatch("[^\n]+") do
     local nome, valor, raridade = linha:match("^([^|]+)|([^|]+)|([^|]+)$")
-    if nome then table.insert(pets, {nome, valor, raridade, ""}) end
+    if nome then table.insert(pets, {nome, valor, raridade, icones[nome] or ""}) end
 end
 
 local gui = Instance.new("ScreenGui")
@@ -39,7 +40,7 @@ gui.Parent = playerGui
 local painel = Instance.new("Frame")
 painel.Size = UDim2.fromOffset(320, 360)
 painel.Position = UDim2.new(0.5, -160, 0.5, -180)
-painel.BackgroundColor3 = Color3.fromRGB(20, 26, 42)
+painel.BackgroundColor3 = Color3.fromRGB(12, 12, 12)
 painel.Parent = gui
 Instance.new("UICorner", painel)
 
@@ -76,14 +77,14 @@ layout.Parent = lista
 for _, pet in ipairs(pets) do
     local linha = Instance.new("Frame")
     linha.Size = UDim2.new(1, -5, 0, 68)
-    linha.BackgroundColor3 = Color3.fromRGB(34, 43, 64)
+    linha.BackgroundColor3 = Color3.fromRGB(100, 12, 17)
     linha.Parent = lista
     Instance.new("UICorner", linha)
 
     local imagem = Instance.new("ImageLabel")
     imagem.Size = UDim2.fromOffset(58, 58)
     imagem.Position = UDim2.fromOffset(5, 5)
-    imagem.BackgroundColor3 = Color3.fromRGB(49, 59, 82)
+    imagem.BackgroundColor3 = Color3.fromRGB(35, 15, 15)
     imagem.Image = pet[4]
     imagem.Parent = linha
     Instance.new("UICorner", imagem)
